@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Kofi 👋
 
-<!--
-**Narehz/Narehz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student at the University of Benin, Nigeria, interested in building practical technology solutions.
 
-Here are some ideas to get you started:
+I'm particularly interested in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Cybersecurity and information security
+- Artificial Intelligence and Machine Learning
+- Software and web development
+- Computer systems and engineering
+
+## Experience
+
+- Cybersecurity Department — Nigerian Police Force, Ugbowo Division.
+- Mentee at the white water research group
+- Technical Department — MindeX Publishers
+- Staff  — Gritin AI
+- Studio Assistant  — Moods and Motion Studio
+- Manager  — G-best CAFE
+
+## Projects
+
+- [Narehz Clothing Materials](https://narehz1.netlify.app/)
+- [Web Project](https://heroic-mousse-8af520.netlify.app/)
+- AI Gym / Exercise Application
+
+## Education
+
+**University of Benin** 
+Maritime Studies, Information and Communication Technology
+**University of Benin**  
+Computer Engineering
+**University of The People** 
+Compter Science
+
+## Current Focus
+
+Developing practical engineering, programming and cybersecurity skills while building projects that solve real problems.
+
+## Connect
+
+- GitHub: [@Narehz](https://github.com/Narehz)
